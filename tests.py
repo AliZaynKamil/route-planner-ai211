@@ -11,7 +11,7 @@ def test_astar_matches_ucs():
     for seed in range(NUM_MAPS):
         grid, start, goal = generate_grid(20, 20, 0.25, 9, seed)
         best = ucs(grid, start, goal)[1]
-        for h in (zero, euclidean, manhattan):
+        for h in (zero,  euclidean, manhattan):
             assert astar(grid, start, goal, h)[1] == best, "mismatch on seed " + str(seed)
     print("PASS: A* (h=0, Euclidean, Manhattan) cost == UCS cost")
 
