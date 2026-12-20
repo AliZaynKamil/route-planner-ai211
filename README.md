@@ -16,8 +16,22 @@ and runtime, and test three hypotheses about search effort versus solution quali
 - Python 3.11 or newer
 - matplotlib (`pip install matplotlib`), only needed for the charts
 
-## Files
+## Core Files
 - grid.py: random map and maze generation
 - heuristics.py: h=0, Euclidean, Manhattan, 2xManhattan
 - algorithms.py: BFS, UCS, Greedy, A*, weighted A*
 - tests.py: automated correctness tests
+-
+##Main experiments
+- experiments.py: runs all algorithms, varying one factor at a time (size, density, cost range)
+- plots.py: reads results.csv, prints tables and saves charts
+
+Extra experiments
+- experiments_extra.py: weighted A* sweep and maze experiment
+- plots_extra.py: reads the extra results, prints tables and saves charts
+- check_heuristics.py: tests admissibility and consistency of each heuristic
+Results
+- results.csv: main experiment results (one row per run)
+- results_weighted.csv, results_maze.csv: extra experiment results
+- chart_*.png: charts produced by plots.py and plots_extra.py
+
