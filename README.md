@@ -27,7 +27,7 @@ Core code
 - heuristics.py: h=0, Euclidean, Manhattan, 2xManhattan
 - algorithms.py: BFS, UCS, Greedy, A*, weighted A*
 - tests.py: automated correctness tests
-- - gui.py: Tkinter viewer (python gui.py)
+- gui.py: Tkinter viewer (python gui.py)
 
 Main experiments
 - experiments.py: runs all algorithms, varying one factor at a time (size, density, cost range)
