@@ -26,6 +26,7 @@ Core code
 - heuristics.py: h=0, Euclidean, Manhattan, 2xManhattan
 - algorithms.py: BFS, UCS, Greedy, A*, weighted A*
 - tests.py: automated correctness tests
+- gui.py: Tkinter viewer (python gui.py)
 
 Main experiments
 - experiments.py: runs all algorithms, varying one factor at a time (size, density, cost range)
@@ -90,6 +91,7 @@ Results
 4. python experiments_extra.py    (creates results_weighted.csv and results_maze.csv)
 5. python plots_extra.py          (creates the extra charts, prints tables)
 6. python check_heuristics.py     (prints the admissibility / consistency table)
+7. gui.py: Tkinter viewer (python gui.py)
 
 Run each experiments file before its matching plots file. All maps use fixed
 random seeds, so results are reproducible (only runtimes vary by machine).
