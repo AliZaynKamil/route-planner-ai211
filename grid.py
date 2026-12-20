@@ -25,7 +25,7 @@ def generate_grid(rows, cols, density, max_cost, seed):
 
 
 def get_neighbors(grid, cell):
-    # returns a list of (neighbor, step_cost) for up, down, left, right
+    # returns a list of (neighbor, step_cost)for left, right, down,up
     r, c = cell
     result = []
     for dr, dc in [(-1, 0), (1, 0), (0, -1), (0, 1)]:
